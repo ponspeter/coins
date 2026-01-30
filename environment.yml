@@ -1,0 +1,26 @@
+name: fastapi-coins
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - postgresql
+  - pip:
+      # FastAPI core
+      - fastapi
+      - uvicorn[standard]
+
+      # HTTP client
+      - httpx
+
+      # Settings / env
+      - pydantic-settings
+      - python-dotenv
+
+      # Database (async)
+      - sqlalchemy>=2.0
+      - asyncpg
+      - psycopg2-binary
+
+      # Migrations
+      - alembic
